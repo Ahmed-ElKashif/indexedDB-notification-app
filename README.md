@@ -30,3 +30,17 @@ A modern, Vanilla JavaScript web application demonstrating full CRUD (Create, Re
 ├── sw.js            # Service worker for push notifications
 └── README.md
 ```
+
+## ⚙️ How to Run Locally
+
+Because this project utilizes a Service Worker, it must be served over a secure context (localhost or https). Simply double-clicking the index.html file will restrict the Service Worker from registering.
+
+Clone the repository:
+
+Bash
+git clone <your-repo-url>
+Open the project folder in your code editor (e.g., VS Code).
+
+Start a local server. If you use VS Code, the Live Server extension is recommended.
+
+When prompted by your browser, allow notifications to see the Service Worker in action.
